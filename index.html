@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.12/css/weather-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h4 class="head"><i class="fa-solid fa-cloud-sun" style="color: rgb(255, 212, 59);"></i> Weather Now</h4>
+    </header>
+    <main>
+        <h3 class="title">How's the sky looking today?</h3>
+        <div class="search-bar">
+            <div class="search-input-wrapper">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input class="inp" type="text" placeholder="Search for a glance">
+            </div>
+            <button class="btn">Search</button>
+        </div>
+        <div class="loader" id="loader">Loading weather data...</div>
+    <div class="weather-grid">
+        <div class="left-panel">
+          <div class="weather-card">
+             <div class="city-info">
+                <h2 id="city-name">Berlin, Germany</h2>
+                <p id="date">Tuesday, Aug 5, 2025</p>
+             </div>
+             <div class="temp-info">
+               <i class="wi wi-day-sunny"></i>
+               <h1 id="temperature">20°</h1>
+             </div>
+           </div>
+            <div class="stats-row">
+              <div class="stat-card">
+                    <p><i class="wi wi-thermometer"></i> Feels Like</p>
+                    <h3 id="feels-like">18°</h3>
+              </div>
+              <div class="stat-card">
+                    <p><i class="wi wi-humidity"></i> Humidity</p>
+                    <h3 id="humidity">46%</h3>
+               </div>
+              <div class="stat-card">
+                    <p><i class="wi wi-strong-wind"></i> Wind</p>
+                    <h3 id="wind">14 km/h</h3>
+             </div>
+             <div class="stat-card">
+                    <p><i class="wi wi-raindrops"></i> Precipitation</p>
+                    <h3 id="precipitation">0 mm</h3>
+             </div>
+          </div>
+            <div class="daily-forecast">
+                 <h4>Daily Forecast</h4>
+                <div class="daily-row" id="daily-row">
+                 
+                 </div>
+           </div>
+        </div>
+        <div class="right-panel">
+            <div class="hourly-header">
+              <h4>Hourly Forecast</h4>
+            </div>
+            <div class="hourly-list" id="hourly-list">
+                <div class="hourly-item">
+                   <i class="wi wi-cloud"></i>
+                   <p>3 PM</p>
+                   <p>20°</p>
+                </div>
+                <div class="hourly-item">
+                    <i class="wi wi-cloud"></i>
+                    <p>4 PM</p>
+                    <p>20°</p>
+                </div>
+                <div class="hourly-item">
+                   <i class="wi wi-day-sunny"></i>
+                   <p>5 PM</p>
+                   <p>20°</p>
+                </div>
+                <div class="hourly-item">
+                    <i class="wi wi-cloud"></i>
+                    <p>6 PM</p>
+                    <p>19°</p>
+                </div>
+                <div class="hourly-item">
+                    <i class="wi wi-cloud"></i>
+                    <p>7 PM</p>
+                    <p>18°</p>
+                </div>
+                <div class="hourly-item">
+                    <i class="wi wi-night-clear"></i>
+                    <p>8 PM</p>
+                    <p>18°</p>
+                </div>
+                <div class="hourly-item">
+                    <i class="wi wi-cloud"></i>
+                    <p>9 PM</p>
+                    <p>17°</p>
+                </div>
+                <div class="hourly-item">
+                    <i class="wi wi-cloud"></i>
+                    <p>10 PM</p>
+                    <p>17°</p>
+                </div>
+            </div>
+        </div>
+    </div> 
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
